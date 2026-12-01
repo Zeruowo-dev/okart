@@ -21,7 +21,7 @@ export const OKART_CUSTOM_PRODUCTS: ProductItem[] = [
     minPrice: 0,
     hasPriceRange: false,
     priceOnRequest: true,
-    images: ['/assets/aistudio/file_000000009fd08210810b724357c33c10_e55168ad.png'],
+    images: [''],
     options: [
       {
         name: 'Select finish & upholstery',
@@ -41,7 +41,7 @@ export const OKART_CUSTOM_PRODUCTS: ProductItem[] = [
         sku: 'OKART-HDC-01',
         price: 0,
         available: true,
-        image: '/assets/aistudio/file_000000009fd08210810b724357c33c10_e55168ad.png',
+        image: '',
       },
       {
         id: 9001012,
@@ -51,7 +51,7 @@ export const OKART_CUSTOM_PRODUCTS: ProductItem[] = [
         sku: 'OKART-HDC-02',
         price: 0,
         available: true,
-        image: '/assets/aistudio/file_000000009fd08210810b724357c33c10_e55168ad.png',
+        image: '',
       },
       {
         id: 9001013,
@@ -61,7 +61,7 @@ export const OKART_CUSTOM_PRODUCTS: ProductItem[] = [
         sku: 'OKART-HDC-03',
         price: 0,
         available: true,
-        image: '/assets/aistudio/file_000000009fd08210810b724357c33c10_e55168ad.png',
+        image: '',
       },
     ],
     description:
@@ -80,7 +80,7 @@ export const OKART_CUSTOM_PRODUCTS: ProductItem[] = [
     minPrice: 0,
     hasPriceRange: false,
     priceOnRequest: true,
-    images: ['/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png'],
+    images: [''],
     options: [
       {
         name: 'Select textile & dimension',
@@ -100,7 +100,7 @@ export const OKART_CUSTOM_PRODUCTS: ProductItem[] = [
         sku: 'OKART-SCS-01',
         price: 0,
         available: true,
-        image: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
+        image: '',
       },
       {
         id: 9001022,
@@ -110,7 +110,7 @@ export const OKART_CUSTOM_PRODUCTS: ProductItem[] = [
         sku: 'OKART-SCS-02',
         price: 0,
         available: true,
-        image: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
+        image: '',
       },
       {
         id: 9001023,
@@ -120,7 +120,7 @@ export const OKART_CUSTOM_PRODUCTS: ProductItem[] = [
         sku: 'OKART-SCS-03',
         price: 0,
         available: true,
-        image: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
+        image: '',
       },
     ],
     description:
@@ -162,7 +162,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
       handle: 'all-furniture',
       title: 'All Furniture',
       description: 'Complete OKART Interiors collection.',
-      image: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
+      image: '',
       productHandles: [],
     }),
     productHandles: [
@@ -175,7 +175,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
     handle: 'all',
     title: 'All Products',
     description: 'Complete OKART Interiors collection.',
-    image: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
+    image: '',
     productHandles: CATALOG_PRODUCTS.map((p) => p.handle),
   },
   'sofas-lounge': {
@@ -183,7 +183,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
     title: 'Sofas & Lounge Seating',
     description:
       'Custom-upholstered curved sofas, modular lounge suites, and statement armchairs crafted for living spaces and hospitality lounges.',
-    image: 'https://makenordic.com/cdn/shop/files/sofaer_900x.png?v=1788272164',
+    image: '',
     productHandles: [
       'the-savannah-curved-sofa',
       ...(RAW_COLLECTIONS['sofas']?.productHandles || []).slice(0, 20),
@@ -195,7 +195,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
     title: 'Bed & Bedroom Furniture',
     description:
       'Serene bedroom benches, upholstered daybeds, bedside tables, and calming textiles tailored to restorative residential and suite interiors.',
-    image: 'https://makenordic.com/cdn/shop/files/Baenke_og_skamler_900x.png?v=1788272640',
+    image: '',
     productHandles: [
       ...(RAW_COLLECTIONS['sofa-beds']?.productHandles || []),
       ...(RAW_COLLECTIONS['benches']?.productHandles || []),
@@ -210,7 +210,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
     title: 'Dining Furniture',
     description:
       'Solid hardwood dining tables, tufted dining chairs, and handcrafted banquettes built to bring families and guests together.',
-    image: 'https://makenordic.com/cdn/shop/files/spiseborde_900x.png?v=1788272366',
+    image: '',
     productHandles: [
       'the-heritage-dining-chair',
       ...(RAW_COLLECTIONS['dining-tables']?.productHandles || []),
@@ -222,7 +222,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
     title: 'Kitchen Cabinetry & Bespoke Furniture',
     description:
       'Made-to-measure kitchen cabinetry, architectural millwork, custom shelving, and bespoke signature pieces fabricated in our workshop.',
-    image: 'https://makenordic.com/cdn/shop/files/reoler_900x.png?v=1788272199',
+    image: '',
     productHandles: [
       'the-savannah-curved-sofa',
       'the-heritage-dining-chair',
@@ -236,7 +236,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
     description:
       'Executive conference tables, reception seating, acoustic lounge systems, and durable hospitality furniture designed for modern workplaces.',
     image:
-      'https://makenordic.com/cdn/shop/files/2_2ad31952-dbcc-43a7-8fcb-aba73589fd86.png?v=1695205161&width=1200',
+      '',
     productHandles: [
       'the-heritage-dining-chair',
       ...(RAW_COLLECTIONS['tables']?.productHandles || []),
@@ -249,7 +249,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
     title: 'Events Furniture',
     description:
       'Statement curved VIP lounges, tufted banquet chairs, bar stools, and modular event seating engineered for high-impact gatherings.',
-    image: 'https://makenordic.com/cdn/shop/files/4_kvadrat1670.png?v=1789560211&width=800',
+    image: '',
     productHandles: [
       'the-savannah-curved-sofa',
       'the-heritage-dining-chair',
@@ -264,7 +264,7 @@ export const OKART_COLLECTIONS: Record<string, CollectionInfo> = {
     description:
       'Complete room packages and curated furnishings from OKART Interiors’ turnkey residential, hospitality, and corporate commissions.',
     image:
-      'https://makenordic.com/cdn/shop/files/spisestue_holmen_cordyard_banner.png?v=1695206185&width=1200',
+      '',
     productHandles: [
       'the-heritage-dining-chair',
       'the-savannah-curved-sofa',
@@ -290,22 +290,22 @@ export interface DesignerProfile {
 export const DESIGNERS: DesignerProfile[] = designersRaw as DesignerProfile[];
 
 export const BRAND_ASSETS = {
-  logoPrimary: '/assets/aistudio/OKART_Interiors_Luxury_Furniture_Logo__1__c7159dd3.png',
-  heritageChair: '/assets/aistudio/file_000000009fd08210810b724357c33c10_e55168ad.png',
-  savannahSofa: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
-  heroDesktop: '/assets/aistudio/pexels-kirti-phadke-316475723-17947890_d587eb9a.jpg',
-  heroMobile: '/assets/aistudio/pexels-kirti-phadke-316475723-17947890_d587eb9a.jpg',
+  logoPrimary: '',
+  heritageChair: '',
+  savannahSofa: '',
+  heroDesktop: '',
+  heroMobile: '',
   paymentIcons:
-    'https://makenordic.com/cdn/shop/files/Betalingsikoner_EU_-_5_kopi.png?v=1770908073&width=936',
-  fabricMacro: 'https://makenordic.com/cdn/shop/files/Design_uden_navn-9.png?v=1695205901&width=1500',
+    '',
+  fabricMacro: '',
   designOwnSofaInsert:
-    'https://makenordic.com/cdn/shop/files/stue_basecamp_goliat_umi_banner.png?v=1695206192&width=1200',
+    '',
   shopLookRoom:
-    'https://makenordic.com/cdn/shop/files/spisestue_holmen_cordyard_banner.png?v=1695206185&width=1200',
-  conceptBanner: 'https://makenordic.com/cdn/shop/files/banner6.png?v=1695205772&width=3600',
-  designersBanner: 'https://makenordic.com/cdn/shop/files/TOPBANNER_-_3000x1000_-7.png?v=1695206214&width=3000',
+    '',
+  conceptBanner: '',
+  designersBanner: '',
   showroomsBanner:
-    'https://makenordic.com/cdn/shop/files/Untitled_design_1_6ec5d5f3-6b56-4ff4-b3e1-9632b8c4d163.png?v=1769774203&width=2500',
+    '',
 };
 
 export const OKART_CONTACT = {
@@ -407,13 +407,13 @@ export const MEGA_MENUS: MegaMenuGroup[] = [
       {
         title: 'The Heritage Dining Chair',
         subtitle: 'Deep button tufting & brass nailhead detail',
-        image: '/assets/aistudio/file_000000009fd08210810b724357c33c10_e55168ad.png',
+        image: '',
         href: '/products/the-heritage-dining-chair',
       },
       {
         title: 'The Savannah Curved Sofa',
         subtitle: 'Bespoke woven stripe upholstery suite',
-        image: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
+        image: '',
         href: '/products/the-savannah-curved-sofa',
       },
     ],
@@ -443,7 +443,7 @@ export const MEGA_MENUS: MegaMenuGroup[] = [
       {
         title: 'Brief · Design · Production · Installation',
         subtitle: 'In-house manufacturing & seamless site installation',
-        image: 'https://makenordic.com/cdn/shop/files/stue_basecamp_goliat_umi_banner.png?v=1695206192&width=1200',
+        image: '',
         href: '/pages/services',
       },
     ],
@@ -465,7 +465,7 @@ export const CATEGORY_CARDS: CategoryCardItem[] = [
     title: 'Sofas & Lounge Seating',
     shortLabel: 'Sofas & Lounge',
     href: '/collections/sofas-lounge',
-    image: 'https://makenordic.com/cdn/shop/files/sofaer_900x.png?v=1788272164',
+    image: '',
     subtitle: 'Custom curved sofas, modular suites & sculptural armchairs',
   },
   {
@@ -473,7 +473,7 @@ export const CATEGORY_CARDS: CategoryCardItem[] = [
     title: 'Bed & Bedroom Furniture',
     shortLabel: 'Bed & Bedroom',
     href: '/collections/bed-bedroom',
-    image: 'https://makenordic.com/cdn/shop/files/Baenke_og_skamler_900x.png?v=1788272640',
+    image: '',
     subtitle: 'Upholstered benches, daybeds, frames & calm bedroom accents',
   },
   {
@@ -481,7 +481,7 @@ export const CATEGORY_CARDS: CategoryCardItem[] = [
     title: 'Dining Furniture',
     shortLabel: 'Dining Furniture',
     href: '/collections/dining-furniture',
-    image: 'https://makenordic.com/cdn/shop/files/spiseborde_900x.png?v=1788272366',
+    image: '',
     subtitle: 'Solid hardwood tables & The Heritage Dining Chair',
   },
   {
@@ -489,7 +489,7 @@ export const CATEGORY_CARDS: CategoryCardItem[] = [
     title: 'Kitchen Cabinetry & Bespoke',
     shortLabel: 'Kitchen Cabinetry & Bespoke',
     href: '/collections/kitchen-cabinetry-bespoke',
-    image: 'https://makenordic.com/cdn/shop/files/reoler_900x.png?v=1788272199',
+    image: '',
     subtitle: 'Precision millwork, pantry systems & custom-built pieces',
   },
   {
@@ -497,7 +497,7 @@ export const CATEGORY_CARDS: CategoryCardItem[] = [
     title: 'Office & Commercial',
     shortLabel: 'Office & Commercial',
     href: '/collections/office-commercial',
-    image: 'https://makenordic.com/cdn/shop/files/2_2ad31952-dbcc-43a7-8fcb-aba73589fd86.png?v=1695205161&width=1200',
+    image: '',
     subtitle: 'Boardroom tables, reception lounges & commercial seating',
   },
   {
@@ -505,7 +505,7 @@ export const CATEGORY_CARDS: CategoryCardItem[] = [
     title: 'Events Furniture',
     shortLabel: 'Events Furniture',
     href: '/collections/events-furniture',
-    image: 'https://makenordic.com/cdn/shop/files/4_kvadrat1670.png?v=1789560211&width=800',
+    image: '',
     subtitle: 'Curved VIP lounges, banquet chairs & statement event seating',
   },
   {
@@ -513,7 +513,7 @@ export const CATEGORY_CARDS: CategoryCardItem[] = [
     title: 'Interior Projects',
     shortLabel: 'Interior Projects',
     href: '/collections/interior-projects',
-    image: 'https://makenordic.com/cdn/shop/files/spisestue_holmen_cordyard_banner.png?v=1695206185&width=1200',
+    image: '',
     subtitle: 'End-to-end residential, corporate & hospitality spaces',
   },
 ];
@@ -558,7 +558,7 @@ export const REAL_HOMES_GALLERY: RealHomePost[] = [
   {
     id: 'rh-1',
     handle: '@okart.interiors · Bodija Residence',
-    image: 'https://makenordic.com/cdn/shop/files/1_sabinaavital.png?v=1789560103&width=800',
+    image: '',
     caption: 'Bespoke living room suite featuring curved boucle upholstery, solid hardwood tables, and warm daylight.',
     location: 'Bodija, Ibadan',
     featuredHandles: ['the-savannah-curved-sofa', 'basecamp-small-open-end-right-2-modules-140x210cm'],
@@ -566,7 +566,7 @@ export const REAL_HOMES_GALLERY: RealHomePost[] = [
   {
     id: 'rh-2',
     handle: '@okart.interiors · Victoria Island Dining',
-    image: 'https://makenordic.com/cdn/shop/files/2_76497c1d-c732-4946-ae8d-795a36b898bb.png?v=1789560162&width=800',
+    image: '',
     caption: 'Private residence dining installation pairing solid timber joinery with tailored upholstered seating.',
     location: 'Victoria Island, Lagos',
     featuredHandles: ['the-heritage-dining-chair', 'holmen-round-dining-table-oak'],
@@ -574,7 +574,7 @@ export const REAL_HOMES_GALLERY: RealHomePost[] = [
   {
     id: 'rh-3',
     handle: '@okart.interiors · Custom Cabinetry',
-    image: 'https://makenordic.com/cdn/shop/files/3_line_olesen.png?v=1789560183&width=800',
+    image: '',
     caption: 'Precision-milled storage and wall-mounted cabinetry fabricated in our Oke-Ado workshop.',
     location: 'Oke-Ado, Ibadan',
     featuredHandles: ['eik-oak-bookcase-large-150x60cm'],
@@ -582,7 +582,7 @@ export const REAL_HOMES_GALLERY: RealHomePost[] = [
   {
     id: 'rh-4',
     handle: '@okart.interiors · Executive Lounge',
-    image: 'https://makenordic.com/cdn/shop/files/4_kvadrat1670.png?v=1789560211&width=800',
+    image: '',
     caption: 'Warm timber panelling and tailored wool armchairs installed for a private client lounge.',
     location: 'Ikoyi, Lagos',
     featuredHandles: ['memo-armchair', 'the-savannah-curved-sofa'],
@@ -590,7 +590,7 @@ export const REAL_HOMES_GALLERY: RealHomePost[] = [
   {
     id: 'rh-5',
     handle: '@okart.interiors · Hospitality Suite',
-    image: 'https://makenordic.com/cdn/shop/files/5_matlanthihlum.png?v=1789560242&width=800',
+    image: '',
     caption: 'Sunlit dining and meeting pavilion crafted for long-lasting daily gatherings.',
     location: 'Ibadan, Oyo State',
     featuredHandles: ['the-heritage-dining-chair', 'holmen-round-dining-table-oak'],
@@ -598,7 +598,7 @@ export const REAL_HOMES_GALLERY: RealHomePost[] = [
   {
     id: 'rh-6',
     handle: '@okart.interiors · Family Living',
-    image: 'https://makenordic.com/cdn/shop/files/6_ee743824-a185-4600-9480-380f7eae825b.png?v=1789560290&width=800',
+    image: '',
     caption: 'Deep modular seating upholstered for comfort, resilience, and everyday residential warmth.',
     location: 'Abuja, FCT',
     featuredHandles: ['basecamp-small-open-end-right-2-modules-140x210cm'],
@@ -606,7 +606,7 @@ export const REAL_HOMES_GALLERY: RealHomePost[] = [
   {
     id: 'rh-7',
     handle: '@okart.interiors · Entry Gallery',
-    image: 'https://makenordic.com/cdn/shop/files/7_hellelomtjernbakken.png?v=1789560328&width=800',
+    image: '',
     caption: 'Custom solid wood bench grounding an airy residence foyer.',
     location: 'Jericho, Ibadan',
     featuredHandles: ['umi-oak-bench-small'],
@@ -614,7 +614,7 @@ export const REAL_HOMES_GALLERY: RealHomePost[] = [
   {
     id: 'rh-8',
     handle: '@okart.interiors · Study Corner',
-    image: 'https://makenordic.com/cdn/shop/files/8_huset_ved_faelleden.png?v=1789560461&width=800',
+    image: '',
     caption: 'Sculptural reading chair crafted with timeless proportions and clean upholstery seams.',
     location: 'Lekki, Lagos',
     featuredHandles: ['memo-armchair'],
@@ -625,17 +625,17 @@ export const TRUE_COST_PILLARS = [
   {
     title: 'Brief & Thoughtful Design',
     body: 'We start by listening carefully to your spatial goals, lifestyle, and aesthetic—translating your brief into functional, timeless designs.',
-    image: 'https://makenordic.com/cdn/shop/files/b1.png?v=1788272753&width=1080',
+    image: '',
   },
   {
     title: 'In-House Production',
     body: 'Every furniture piece, cabinet, and tufted frame is crafted in our own workshop combining time-honoured artisanal techniques with modern precision.',
-    image: 'https://makenordic.com/cdn/shop/files/b2.png?v=1788272774&width=2000',
+    image: '',
   },
   {
     title: 'Expert Delivery & Installation',
     body: 'Right furniture, right price, right time. Our installation team delivers and finishes every project seamlessly—no shortcuts, no excuses.',
-    image: 'https://makenordic.com/cdn/shop/files/b3.png?v=1788272794&width=2000',
+    image: '',
   },
 ];
 
@@ -690,7 +690,7 @@ export const OKART_SERVICES: OkartServiceItem[] = [
       { scope: 'Solid Hardwood Dining Tables', price: '₦1,850,000 – ₦5,200,000' },
     ],
     deliverables: ['Custom dimensions & upholstery', 'Hardwood frame joinery', 'Direct workshop fabrication'],
-    image: '/assets/aistudio/file_000000009fd08210810b724357c33c10_e55168ad.png',
+    image: '',
     href: '/pages/bespoke',
   },
   {
@@ -705,7 +705,7 @@ export const OKART_SERVICES: OkartServiceItem[] = [
       { scope: 'Walk-In Wardrobes & Wall Panelling', price: 'From ₦2,800,000' },
     ],
     deliverables: ['Site measurement & 3D layout', 'Soft-close hardware & moisture-sealed finishes', 'Full on-site fitting'],
-    image: 'https://makenordic.com/cdn/shop/files/reoler_900x.png?v=1788272199',
+    image: '',
     href: '/collections/kitchen-cabinetry-bespoke',
   },
   {
@@ -721,7 +721,7 @@ export const OKART_SERVICES: OkartServiceItem[] = [
     ],
     deliverables: ['Space planning & workstation systems', 'Hospitality booth & lounge upholstery', 'Scheduled multi-room installation'],
     image:
-      'https://makenordic.com/cdn/shop/files/2_2ad31952-dbcc-43a7-8fcb-aba73589fd86.png?v=1695205161&width=1200',
+      '',
     href: '/collections/office-commercial',
   },
   {
@@ -736,7 +736,7 @@ export const OKART_SERVICES: OkartServiceItem[] = [
       { scope: 'Architectural Gala & Brand Staging', price: 'From ₦9,500,000' },
     ],
     deliverables: ['Curved VIP lounge clusters', 'Tufted banquet chairs', 'Timed event delivery & setup'],
-    image: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
+    image: '',
     href: '/collections/events-furniture',
   },
 ];
@@ -761,7 +761,7 @@ export const OKART_PROJECTS: OkartProjectItem[] = [
     scope: 'Full Residence · Sofas, Dining & Kitchen Cabinetry',
     summary:
       'A serene six-bedroom family residence featuring bespoke striped curved seating, custom oak kitchen cabinetry, and deep tufted Heritage Dining Chairs.',
-    image: 'https://makenordic.com/cdn/shop/files/1_sabinaavital.png?v=1789560103&width=800',
+    image: '',
     featuredHandles: ['the-savannah-curved-sofa', 'the-heritage-dining-chair'],
   },
   {
@@ -773,7 +773,7 @@ export const OKART_PROJECTS: OkartProjectItem[] = [
     summary:
       'Tailored executive conference seating, custom timber storage walls, and reception lounges built and installed on schedule without interrupting operations.',
     image:
-      'https://makenordic.com/cdn/shop/files/2_2ad31952-dbcc-43a7-8fcb-aba73589fd86.png?v=1695205161&width=1200',
+      '',
     featuredHandles: ['eik-oak-bookcase-large-150x60cm', 'memo-armchair'],
   },
   {
@@ -785,7 +785,7 @@ export const OKART_PROJECTS: OkartProjectItem[] = [
     summary:
       'Rich chestnut leather dining seating with antique brass nailhead trim paired with bespoke solid hardwood dining tables for an intimate fine-dining venue.',
     image:
-      'https://makenordic.com/cdn/shop/files/spisestue_holmen_cordyard_banner.png?v=1695206185&width=1200',
+      '',
     featuredHandles: ['the-heritage-dining-chair', 'holmen-round-dining-table-oak'],
   },
   {
@@ -796,7 +796,7 @@ export const OKART_PROJECTS: OkartProjectItem[] = [
     scope: 'Events Furniture · Custom Curved Seating',
     summary:
       'Multi-piece curved linen-striped lounge installations engineered for conversational flow at an annual cultural & corporate gala.',
-    image: 'https://makenordic.com/cdn/shop/files/4_kvadrat1670.png?v=1789560211&width=800',
+    image: '',
     featuredHandles: ['the-savannah-curved-sofa', 'vilhelm-bar-stool'],
   },
 ];
@@ -877,7 +877,7 @@ export const SHOWROOMS: ShowroomInfo[] = [
     phone: '09090643748',
     email: 'contact@okartinteriors.ng',
     image:
-      'https://makenordic.com/cdn/shop/files/2_2ad31952-dbcc-43a7-8fcb-aba73589fd86.png?v=1695205161&width=1200',
+      '',
     hours: [
       { day: 'Monday – Friday', time: '09.00 – 18.00' },
       { day: 'Saturday', time: '10.00 – 16.00' },
@@ -893,7 +893,7 @@ export const SHOWROOMS: ShowroomInfo[] = [
     phone: '09090643748',
     email: 'contact@okartinteriors.ng',
     image:
-      'https://makenordic.com/cdn/shop/files/3_3808df20-590d-4775-b126-f51d1efce66b.png?v=1695205288&width=1200',
+      '',
     hours: [
       { day: 'Monday – Saturday', time: '09.00 – 18.00' },
     ],
@@ -986,7 +986,7 @@ export const PLANNER_MODULES: PlannerModuleSpec[] = [
     depthCm: 105,
     basePriceNgn: 2380000,
     image:
-      'https://cdn.shopify.com/s/files/1/0761/4172/3961/files/1_Singleshot_RWL-218_8eefe602-9cee-41fe-bcec-9362fdfbed7b.png?v=1695215223',
+      '',
   },
   {
     id: 'mod-center',
@@ -995,7 +995,7 @@ export const PLANNER_MODULES: PlannerModuleSpec[] = [
     widthCm: 105,
     depthCm: 105,
     basePriceNgn: 1830000,
-    image: 'https://cdn.shopify.com/s/files/1/0761/4172/3961/files/AA01-3B.png?v=1773402529',
+    image: '',
   },
   {
     id: 'mod-corner',
@@ -1004,7 +1004,7 @@ export const PLANNER_MODULES: PlannerModuleSpec[] = [
     widthCm: 105,
     depthCm: 105,
     basePriceNgn: 2380000,
-    image: 'https://cdn.shopify.com/s/files/1/0761/4172/3961/files/AA01-8E.png?v=1773402364',
+    image: '',
   },
   {
     id: 'mod-chaiselongue-r',
@@ -1013,7 +1013,7 @@ export const PLANNER_MODULES: PlannerModuleSpec[] = [
     widthCm: 105,
     depthCm: 140,
     basePriceNgn: 2680000,
-    image: 'https://cdn.shopify.com/s/files/1/0761/4172/3961/files/AA01-9D.png?v=1773402676',
+    image: '',
   },
   {
     id: 'mod-open-end-r',
@@ -1022,7 +1022,7 @@ export const PLANNER_MODULES: PlannerModuleSpec[] = [
     widthCm: 105,
     depthCm: 105,
     basePriceNgn: 2380000,
-    image: 'https://cdn.shopify.com/s/files/1/0761/4172/3961/files/AA01-8D.png?v=1773402470',
+    image: '',
   },
   {
     id: 'mod-pouf',
@@ -1032,7 +1032,7 @@ export const PLANNER_MODULES: PlannerModuleSpec[] = [
     depthCm: 70,
     basePriceNgn: 1280000,
     image:
-      'https://cdn.shopify.com/s/files/1/0761/4172/3961/files/1_Singleshot_RWL-218_6b4b88c3-3f28-4ba5-9a48-cecd491c3865.png?v=1695215793',
+      '',
   },
 ];
 
