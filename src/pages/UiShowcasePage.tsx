@@ -1205,10 +1205,6 @@ export function UiShowcasePage({ onExitShowcase }: UiShowcasePageProps) {
                       <Search className="w-3 h-3 text-[#777859]" />
                       <span>Search...</span>
                     </div>
-                    <span className="inline-flex items-center gap-1 text-[11px] uppercase tracking-[0.12em] text-[#1C1C1C]">
-                      <User className="w-3.5 h-3.5" />
-                      Sign Up
-                    </span>
                     <span className="relative p-1.5">
                       <ShoppingBag className="w-4 h-4" />
                       <span className="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-[#EDE5D5] border border-[#82674F] text-[9px] flex items-center justify-center">
@@ -1691,8 +1687,6 @@ export function UiShowcasePage({ onExitShowcase }: UiShowcasePageProps) {
               { label: 'Home', path: '/' },
               { label: 'Our Products', path: '/products' },
               { label: 'Heritage Chair PDP', path: '/products/the-heritage-dining-chair' },
-              { label: 'Video Showcase', path: '/pages/video' },
-              { label: 'Sign Up', path: '/signup' },
               { label: 'Contact', path: '/pages/contact' },
             ].map((route) => (
               <button

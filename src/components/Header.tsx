@@ -10,7 +10,7 @@ import { useStore } from '../context/StoreContext';
 import { filterAndSortProducts } from '../utils/storeLogic';
 
 export function Header() {
-  const { currentPath, navigate, products, cartTotals, setCartOpen, userAccount } = useStore();
+  const { currentPath, navigate, products, cartTotals, setCartOpen } = useStore();
   const [activeMenuId, setActiveMenuId] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -246,31 +246,6 @@ export function Header() {
             <Search className="w-[18px] h-[18px]" />
           </button>
 
-          <a
-            href={userAccount ? '/account' : '/signup'}
-            onClick={(e) => {
-              e.preventDefault();
-              navigate(userAccount ? '/account' : '/signup');
-            }}
-            aria-label={userAccount ? 'Client account' : 'Sign Up'}
-            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 text-[11px] uppercase tracking-[0.12em] text-[#1C1C1C] hover:text-[#82674F] whitespace-nowrap shrink-0 transition-colors"
-          >
-            <User className="w-4 h-4 stroke-[1.5]" />
-            <span>{userAccount ? 'Account' : 'Sign Up'}</span>
-          </a>
-
-          <a
-            href={userAccount ? '/account' : '/signup'}
-            onClick={(e) => {
-              e.preventDefault();
-              navigate(userAccount ? '/account' : '/signup');
-            }}
-            aria-label="Sign up or view account"
-            className="sm:hidden p-2 text-[#1C1C1C]"
-          >
-            <User className="w-[18px] h-[18px] stroke-[1.5]" />
-          </a>
-
           <button
             type="button"
             onClick={() => setCartOpen(true)}
@@ -453,7 +428,6 @@ export function Header() {
                 </div>
                 <ul className="space-y-1">
                   {[
-                    { label: 'The Video Showcase', href: '/pages/video' },
                     { label: 'Designers & Craft Studios', href: '/pages/designers' },
                     { label: 'Frequently Asked Questions', href: '/pages/customer-service' },
                     { label: 'Terms & Conditions', href: '/pages/terms-and-conditions' },
@@ -489,17 +463,6 @@ export function Header() {
               className="block w-full text-center py-3 rounded-full bg-[#EDE5D5] border border-[#B9A78B] text-[#2B1E12] text-[11px] uppercase tracking-[0.16em]"
             >
               Commission Bespoke Piece
-            </a>
-            <a
-              href={userAccount ? '/account' : '/signup'}
-              onClick={(e) => {
-                e.preventDefault();
-                setMobileMenuOpen(false);
-                navigate(userAccount ? '/account' : '/signup');
-              }}
-              className="block w-full text-center py-3 rounded-full bg-[#777859] text-white text-[11px] uppercase tracking-[0.16em]"
-            >
-              {userAccount ? 'My OKART Account' : 'Client Sign Up'}
             </a>
           </div>
         </div>

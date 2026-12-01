@@ -295,8 +295,6 @@ export const BRAND_ASSETS = {
   savannahSofa: '/assets/aistudio/file_0000000017d08243b8944982d049802a_85f1893b.png',
   heroDesktop: '/assets/aistudio/pexels-kirti-phadke-316475723-17947890_d587eb9a.jpg',
   heroMobile: '/assets/aistudio/pexels-kirti-phadke-316475723-17947890_d587eb9a.jpg',
-  forestVideo: '/assets/aistudio/17261495_1080_1920_60fps_7ba6cbf9.mp4',
-  forestPoster: '/assets/aistudio/pexels-kirti-phadke-316475723-17947890_d587eb9a.jpg',
   paymentIcons:
     'https://makenordic.com/cdn/shop/files/Betalingsikoner_EU_-_5_kopi.png?v=1770908073&width=936',
   fabricMacro: 'https://makenordic.com/cdn/shop/files/Design_uden_navn-9.png?v=1695205901&width=1500',
@@ -429,7 +427,6 @@ export const MEGA_MENUS: MegaMenuGroup[] = [
         links: [
           { label: 'All Services Overview', href: '/pages/services' },
           { label: 'Bespoke Furniture Commissions', href: '/pages/bespoke' },
-          { label: 'Workshop & Craft Video Showcase', href: '/pages/video' },
           { label: 'Modular Sofa Configurator', href: '/pages/planner' },
         ],
       },
@@ -439,7 +436,6 @@ export const MEGA_MENUS: MegaMenuGroup[] = [
           { label: 'Ibadan Showroom & Consultations', href: '/pages/showrooms' },
           { label: 'Material & Textile Library', href: '/pages/fabric-types-and-colors' },
           { label: 'Request a Quotation', href: '/pages/contact' },
-          { label: 'Create Client Account', href: '/signup' },
         ],
       },
     ],
@@ -449,12 +445,6 @@ export const MEGA_MENUS: MegaMenuGroup[] = [
         subtitle: 'In-house manufacturing & seamless site installation',
         image: 'https://makenordic.com/cdn/shop/files/stue_basecamp_goliat_umi_banner.png?v=1695206192&width=1200',
         href: '/pages/services',
-      },
-      {
-        title: 'The Video Showcase',
-        subtitle: 'Inside the OKART Interiors workshop',
-        image: 'https://makenordic.com/cdn/shop/files/spisestue_holmen_cordyard_banner.png?v=1695206185&width=1200',
-        href: '/pages/video',
       },
     ],
   },

@@ -64,10 +64,9 @@ export function CartPage() {
     removeFromCart,
     navigate,
     placeDemoOrder,
-    userAccount,
   } = useStore();
-  const [customerName, setCustomerName] = useState(userAccount?.fullName || '');
-  const [email, setEmail] = useState(userAccount?.email || '');
+  const [customerName, setCustomerName] = useState('');
+  const [email, setEmail] = useState('');
   const [address, setAddress] = useState('');
   const [city, setCity] = useState('');
   const [confirmedOrderId, setConfirmedOrderId] = useState<string | null>(null);
@@ -277,8 +276,6 @@ export function AccountPage() {
     wishlist,
     orders,
     quoteRequests,
-    userAccount,
-    signOutAccount,
     getProductByHandle,
     navigate,
   } = useStore();
@@ -296,33 +293,9 @@ export function AccountPage() {
               OKART INTERIORS CLIENT UNIVERSE
             </p>
             <h1 className="font-serif-display text-[40px] text-[#2B1E12] mt-1">
-              {userAccount ? `Welcome, ${userAccount.fullName}` : 'Client Account'}
+              Client Account
             </h1>
           </div>
-
-          {userAccount ? (
-            <div className="flex items-center gap-3">
-              <span className="inline-flex items-center gap-1.5 px-4 py-2 bg-white border border-[#D5D4D3] text-[12px] text-[#2B1E12]">
-                <UserCheck className="w-4 h-4 text-[#777859]" />
-                {userAccount.clientType}
-              </span>
-              <button
-                type="button"
-                onClick={signOutAccount}
-                className="px-5 py-2 rounded-full border border-[#D5D4D3] text-[11px] uppercase tracking-[0.14em] text-[#4F3926] hover:bg-white cursor-pointer"
-              >
-                Sign Out
-              </button>
-            </div>
-          ) : (
-            <button
-              type="button"
-              onClick={() => navigate('/signup')}
-              className="px-7 py-3 rounded-full bg-[#EDE5D5] hover:bg-[#DFD2BC] border border-[#B9A78B] text-[#2B1E12] text-[11px] uppercase tracking-[0.16em] cursor-pointer"
-            >
-              Sign Up for an Account
-            </button>
-          )}
         </div>
 
         {/* Custom Quote Requests */}

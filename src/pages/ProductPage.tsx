@@ -32,7 +32,6 @@ export function ProductPage({ handle }: ProductPageProps) {
     wishlist,
     toggleWishlist,
     submitQuoteRequest,
-    userAccount,
   } = useStore();
 
   const product = getProductByHandle(handle) || products[0];
@@ -45,9 +44,9 @@ export function ProductPage({ handle }: ProductPageProps) {
   const [openAccordion, setOpenAccordion] = useState<'desc' | 'specs' | null>('desc');
   const [lookHotspotIdx, setLookHotspotIdx] = useState(0);
 
-  const [quoteName, setQuoteName] = useState(userAccount?.fullName || '');
-  const [quotePhone, setQuotePhone] = useState(userAccount?.phone || '');
-  const [quoteEmail, setQuoteEmail] = useState(userAccount?.email || '');
+  const [quoteName, setQuoteName] = useState('');
+  const [quotePhone, setQuotePhone] = useState('');
+  const [quoteEmail, setQuoteEmail] = useState('');
   const [quoteNotes, setQuoteNotes] = useState('');
   const [quoteSubmittedId, setQuoteSubmittedId] = useState<string | null>(null);
 

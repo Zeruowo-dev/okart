@@ -18,8 +18,6 @@ import {
   BespokePage,
   ProjectsPage,
   ServicesPage,
-  SignUpPage,
-  VideoLandingPage,
 } from './pages/OkartPages';
 import { UiShowcasePage } from './pages/UiShowcasePage';
 
@@ -49,17 +47,11 @@ function RouterView() {
       const slug = cleanPath.replace('/blogs/designers/', '');
       return <DesignerDetailPage slug={slug} />;
     }
-    if (cleanPath === '/signup') {
-      return <SignUpPage />;
-    }
     if (cleanPath === '/pages/services') {
       return <ServicesPage />;
     }
     if (cleanPath === '/pages/projects') {
       return <ProjectsPage />;
-    }
-    if (cleanPath === '/pages/video') {
-      return <VideoLandingPage />;
     }
     if (cleanPath === '/pages/bespoke') {
       return <BespokePage />;
