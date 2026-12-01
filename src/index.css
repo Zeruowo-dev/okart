@@ -64,6 +64,11 @@
 }
 
 @layer base {
+  img:not([src]),
+  img[src=""] {
+    visibility: hidden;
+  }
+
   html {
     scroll-behavior: smooth;
     background-color: var(--background-primary);

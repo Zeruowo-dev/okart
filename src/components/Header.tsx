@@ -120,11 +120,7 @@ export function Header() {
             aria-label="OKART Interiors Home"
             className="flex items-center gap-2.5 py-1"
           >
-            <img
-              src={BRAND_ASSETS.logoPrimary}
-              alt="OKART Interiors"
-              className="h-12 w-auto object-contain mix-blend-multiply"
-            />
+            <span className="font-serif text-2xl tracking-[0.2em] text-[#1C1C1C]">OKART</span>
           </a>
         </div>
 
@@ -348,11 +344,7 @@ export function Header() {
         <div className="relative w-full max-w-sm bg-white h-dvh overflow-y-auto p-6 flex flex-col justify-between z-10 shadow-2xl">
           <div>
             <div className="flex items-center justify-between pb-4 border-b border-[#E1E0DD]">
-              <img
-                src={BRAND_ASSETS.logoPrimary}
-                alt="OKART Interiors"
-                className="h-11 w-auto object-contain mix-blend-multiply"
-              />
+              <span className="font-serif text-xl tracking-[0.2em] text-[#1C1C1C]">OKART</span>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
