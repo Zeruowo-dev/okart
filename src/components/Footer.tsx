@@ -8,7 +8,6 @@ const EXPLORE_LINKS = [
   { label: 'Our Services', href: '/pages/services' },
   { label: 'Our Projects', href: '/pages/projects' },
   { label: 'Bespoke Studio', href: '/pages/bespoke' },
-  { label: 'The Video Showcase', href: '/pages/video' },
   { label: 'Modular Sofa Planner', href: '/pages/planner' },
   { label: 'Fabric & Leather Library', href: '/pages/fabric-types-and-colors' },
 ];
@@ -17,7 +16,6 @@ const POLICY_LINKS = [
   { label: 'Terms & Conditions', href: '/pages/terms-and-conditions' },
   { label: 'Refund & Returns Policy', href: '/pages/refund-policy' },
   { label: 'Contact Us', href: '/pages/contact' },
-  { label: 'Sign Up / Client Account', href: '/signup' },
   { label: 'Frequently Asked Questions', href: '/pages/customer-service' },
   { label: 'Ibadan Showroom', href: '/pages/showrooms' },
   { label: 'Request a Quotation', href: '/pages/contact' },

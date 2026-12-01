@@ -30,15 +30,6 @@ export interface QuoteRequestRecord {
   status: string;
 }
 
-export interface UserAccount {
-  id: string;
-  fullName: string;
-  email: string;
-  phone: string;
-  clientType: string;
-  joinedAt: string;
-}
-
 interface StoreContextValue {
   currentPath: string;
   navigate: (to: string) => void;
@@ -62,9 +53,6 @@ interface StoreContextValue {
   placeDemoOrder: (customerName: string, email: string, address: string, city: string) => OrderRecord;
   quoteRequests: QuoteRequestRecord[];
   submitQuoteRequest: (input: Omit<QuoteRequestRecord, 'id' | 'createdAt' | 'status'>) => QuoteRequestRecord;
-  userAccount: UserAccount | null;
-  signUpAccount: (input: Omit<UserAccount, 'id' | 'joinedAt'>) => UserAccount;
-  signOutAccount: () => void;
   newsletterSubscribed: boolean;
   subscribeNewsletter: (name: string, email: string) => void;
   toastMessage: string | null;
@@ -77,7 +65,6 @@ const CART_STORAGE_KEY = 'okart_cart_v2';
 const WISHLIST_STORAGE_KEY = 'okart_wishlist_v1';
 const ORDERS_STORAGE_KEY = 'okart_orders_v1';
 const QUOTES_STORAGE_KEY = 'okart_quotes_v1';
-const ACCOUNT_STORAGE_KEY = 'okart_account_v1';
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [currentPath, setCurrentPath] = useState<string>(() => {
@@ -120,14 +107,6 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     }
   });
 
-  const [userAccount, setUserAccount] = useState<UserAccount | null>(() => {
-    try {
-      const saved = localStorage.getItem(ACCOUNT_STORAGE_KEY);
-      return saved ? (JSON.parse(saved) as UserAccount) : null;
-    } catch {
-      return null;
-    }
-  });
 
   const [cartOpen, setCartOpen] = useState(false);
   const [newsletterSubscribed, setNewsletterSubscribed] = useState(false);
@@ -165,17 +144,6 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     }
   }, [quoteRequests]);
 
-  useEffect(() => {
-    try {
-      if (userAccount) {
-        localStorage.setItem(ACCOUNT_STORAGE_KEY, JSON.stringify(userAccount));
-      } else {
-        localStorage.removeItem(ACCOUNT_STORAGE_KEY);
-      }
-    } catch {
-      // ignore
-    }
-  }, [userAccount]);
 
   useEffect(() => {
     const onPopState = () => {
@@ -374,29 +342,6 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     [showToast]
   );
 
-  const signUpAccount = useCallback(
-    (input: Omit<UserAccount, 'id' | 'joinedAt'>): UserAccount => {
-      const account: UserAccount = {
-        ...input,
-        id: `OKC-${Math.floor(1000 + Math.random() * 9000)}`,
-        joinedAt: new Date().toLocaleDateString('en-GB', {
-          day: 'numeric',
-          month: 'short',
-          year: 'numeric',
-        }),
-      };
-      setUserAccount(account);
-      showToast(`Welcome to OKART Interiors, ${account.fullName}`);
-      return account;
-    },
-    [showToast]
-  );
-
-  const signOutAccount = useCallback(() => {
-    setUserAccount(null);
-    showToast('Signed out of your OKART Interiors account');
-  }, [showToast]);
-
   const subscribeNewsletter = useCallback(
     (name: string, _email: string) => {
       setNewsletterSubscribed(true);
@@ -432,9 +377,6 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         placeDemoOrder,
         quoteRequests,
         submitQuoteRequest,
-        userAccount,
-        signUpAccount,
-        signOutAccount,
         newsletterSubscribed,
         subscribeNewsletter,
         toastMessage,

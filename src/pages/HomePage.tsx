@@ -408,41 +408,6 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 9. VIDEO LANDING SHOWCASE BAND */}
-      <section className="relative w-full h-[380px] md:h-[520px] overflow-hidden bg-[#2A3323]">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          poster={BRAND_ASSETS.forestPoster}
-          className="w-full h-full object-cover"
-        >
-          <source src={BRAND_ASSETS.forestVideo} type="video/mp4" />
-        </video>
-        <div className="absolute inset-0 bg-[#2B1E12]/45 flex items-center justify-center text-center px-6">
-          <div className="max-w-xl text-white">
-            <p className="text-[10px] uppercase tracking-[0.22em] text-white/85">
-              INSIDE THE OKART INTERIORS WORKSHOP
-            </p>
-            <h2 className="font-serif-display text-[38px] md:text-[48px] mt-2 leading-tight">
-              Watch Our Craftsmanship Story
-            </h2>
-            <p className="text-[13px] text-white/90 mt-3 leading-relaxed">
-              Experience how our artisans combine traditional joinery, upholstery, and modern precision from initial brief to final installation.
-            </p>
-            <button
-              type="button"
-              onClick={() => navigate('/pages/video')}
-              className="mt-6 inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-white text-[#1C1C1C] hover:bg-[#EDE5D5] hover:text-[#2B1E12] text-[11px] uppercase tracking-[0.16em] transition-colors cursor-pointer"
-            >
-              <Play className="w-3.5 h-3.5 fill-current" />
-              <span>Open Video Landing Page</span>
-            </button>
-          </div>
-        </div>
-      </section>
-
       {/* 10. GOOGLE REVIEWS SECTION */}
       <GoogleReviewsSection />
 
